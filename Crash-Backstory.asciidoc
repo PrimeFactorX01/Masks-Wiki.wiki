@@ -1,4 +1,6 @@
 = Who needs Hero Support
+
+== Backstory
 My parents think they have it rough.
 
 I mean, God, I know they’re the kids of, like, this super hero team-up extraordinaire, but how do you think it feels to be the grandkid of the one, the only Black Mirror? Or, hey, how about being the grandkid of the Flamingo Shadow? Or maybe Steel Wonder and the Grasshopper? That might not be too big a thing on its own, but throw in the fact that your parents are, in fact, masked avengers in their own right, too? Not to mention about half of your aunts and uncles are off fighting crime in spandex of their own?
@@ -40,3 +42,25 @@ I’m just a little nervous that when I do it from behind the keyboard of an ana
 It’s like dad says, “Heroes are the ones that get things done. Who fight unfightable foes. Who really cares how they locate the abomination, as long as they bring it down?”
 
 Who, indeed?
+
+== Interview
+
+Interview
+
+How did you get your powers?::
+Born into them. I mean, with four super grandparents, and two super parents, what else was I gonna be? I do remember the first time I actually used it, though. The ‘rents had me in the ring with this training bot. I was supposed to be kicking its ass all over the place. I think I was about 5? Anyway, Dad gets called away to talk to the President, and when he gets back, I’ve got the thing open and am up to my elbows in circuit boards. I’d been trying to reprogram it to let me win, but I told him I was just cranking up the difficulty. He was pleased. I got a concussion.
++
+Really, everything else manifested around puberty. The telepathic thing, I mean. No, I don’t read minds, thank God. I can barely handle reading body language. But the whole psychic-attack element did make things a little bit easier around the house. And at school. I know, we’re not really supposed to do that kind of stuff, but seeing Claudia Moralez come to school with circles under her eyes after a week of screaming nightmares was totally worth bending the code a bit.
+
+What do you do for fun?::
+I know what I’m supposed to say–I hunt down evil doers and bring them to justice.
++
+Really, though? Give me one hour with the Titan Supercomputer and I would be in heaven. Or, hell, I dunno, a couple hours in the Library of Congress? The microfiche and data libraries, I mean. Or...maybe just a chance to pick the brain of Ilya Sutskever.
+
+Who, outside the team, thinks better of you than you do?::
+It’s not really that people think badly of me, I guess. It’s just that they don’t get what I do, and why I do it. Mom and Dad, and even the grandparents love me, but they have a very clear idea of what a superhero does, and bending over a workbench isn’t it.
++
+I guess if I were going to answer that honestly, though, I’d probably be my Aunt, Phantom Hex. Aunt Hex at least kind of understands the brain thing, given that her powers are basically all telepathic too, or whatever. I mean, she still wields a mean bullwhip, but mostly she’s known for mind-flaying her villains before she turns them in. Mom and Dad don’t talk about her too much, because they think she’s walking a pretty fine line between the Code, and actually being a villain, not a hero, but that means when I take off to her place, I’m way less likely to get tracked down and dragged back before I’m ready to leave.
+
+Why do you try to be a hero?::
+Why don’t you?
