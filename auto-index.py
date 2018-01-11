@@ -5,6 +5,18 @@
 import os
 import re
 
+class Character:
+    """ Character and Blurb """
+
+    def __init__(self, name, blurb):
+        self.name = name
+        self.blurb = blurb
+
+
+    def toAsciidoc(self):
+        string = self.name + "\n\n"
+
+        return string
 
 def main():
 
@@ -19,10 +31,11 @@ def printNpcs(npcList):
     with open('npc-list.asciidoc', 'w') as file:
 
         file.write('= NPC List\n:showtitle!:\n\n')
-        file.writelines(npcList)
+        # file.writelines(npcList)
 
 def parseFiles(filenames):
 
+    characters = []
     names = []
     blurbs = {}
 
@@ -34,33 +47,32 @@ def parseFiles(filenames):
             name = name.strip()
             if name == "":
                 continue
-            names.append(name)
-            print(name)
 
-
-            print(file.readline())
-            print(file.readline())
+            file.readline()
+            file.readline()
 
             line = file.readline().strip()
-            print(line)
 
+            blurb = []
             if (line == "AKA::"):
                 otherName = file.readline().strip()
-                names.append(otherName)
-                blurbs[otherName] = "see " + name + '\n'
+                blurb = {"see " + name + '\n',}
+                alias = Character(otherName, blurb)
+                characters.append(alias)
 
-            blurb = ""
+            blurb = []
 
             for line in file:
                 if line[0:2] == "==":
                     break
                 else:
-                    blurb += line
+                    blurb.append(line)
 
-            blurbs[name] = blurb
+            newCharacter = Character(name, blurb)
+            characters.append(newCharacter)
 
-    print(names)
-    return names
+    for char in characters:
+        print(char.toAsciidoc())
 
 
 
