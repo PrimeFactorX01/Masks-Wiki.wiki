@@ -1,7 +1,10 @@
 = Foreman
 :showtitle!:
 
-A supervillian that once led the Wrecking Crew. And Howard’s Dad. Until recently, called Tranquility Gardens Super MAX home. Currently amnesiac.
+A supervillian that once led the Wrecking Crew.
+And Howard’s Dad.
+Until recently, called Tranquility Gardens Super MAX home.
+Currently amnesiac.
 
 == Overview
 

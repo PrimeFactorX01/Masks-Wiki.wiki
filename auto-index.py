@@ -14,7 +14,10 @@ class Character:
 
 
     def toAsciidoc(self):
-        string = self.name + "\n\n"
+        string = '\n== ' + self.name + "\n\n"
+
+        string += "".join(self.blurb)
+
 
         return string
 
@@ -28,16 +31,15 @@ def getFileNames():
 
 def printNpcs(npcList):
 
-    with open('npc-list.asciidoc', 'w') as file:
+    with open('Non-Player-Characters.asciidoc', 'w') as file:
 
         file.write('= NPC List\n:showtitle!:\n\n')
-        # file.writelines(npcList)
 
+        for npc in npcList:
+            file.write(npc.toAsciidoc())
 def parseFiles(filenames):
 
     characters = []
-    names = []
-    blurbs = {}
 
     for filename in filenames:
         path = "npc/" + filename
@@ -53,14 +55,15 @@ def parseFiles(filenames):
 
             line = file.readline().strip()
 
-            blurb = []
+            blurb = list()
             if (line == "AKA::"):
                 otherName = file.readline().strip()
-                blurb = {"see " + name + '\n',}
-                alias = Character(otherName, blurb)
+                otherBlurb = {"see " + name + '\n',}
+                alias = Character(otherName, otherBlurb)
                 characters.append(alias)
+            else:
+                blurb.append(line)
 
-            blurb = []
 
             for line in file:
                 if line[0:2] == "==":
@@ -71,8 +74,9 @@ def parseFiles(filenames):
             newCharacter = Character(name, blurb)
             characters.append(newCharacter)
 
-    for char in characters:
-        print(char.toAsciidoc())
+
+    list.sort(characters, key= lambda x:x.name)
+    return characters
 
 
 
