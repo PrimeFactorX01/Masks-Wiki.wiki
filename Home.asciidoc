@@ -6,5 +6,5 @@ Welcome to the Masks-Wiki wiki!
 ** link:Pluck[]
 ** link:Rufio[]
 ** link:Splendid[]
-* NPCs
-* Game Logs
+* link:Non-player-Characters[NPCs]
+* link:logs[Session Logs]

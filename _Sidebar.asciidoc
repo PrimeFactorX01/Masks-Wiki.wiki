@@ -1,4 +1,5 @@
 [%hardbreaks]
+link:Home[*Table of Contents*]
 link:player-characters[PCs]
 link:Non-player-characters[NPCs]
 link:Logs[]
