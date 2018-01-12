@@ -8,7 +8,7 @@ Quantum is connected to an unknown number of his parallel selves.
 This gives him an incredible amount of mental processing power.
 Unfortunately, it only works when he is not being watched.
 
-= Overview
+== Overview
 
 Real name::
 Dr. Kwan Tum
