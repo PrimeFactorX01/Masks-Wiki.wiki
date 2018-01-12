@@ -7,6 +7,7 @@ import re
 
 class Character:
     """ Character and Blurb """
+    baseUrl = "https://github.com/PrimeFactorX01/Masks-Wiki/wiki/"
 
     def __init__(self, name, blurb, filename):
         self.name = name
@@ -18,6 +19,8 @@ class Character:
         string = '\n=== ' + self.name + "\n\n"
 
         string += "".join(self.blurb)
+
+        string += " link:" + Character.baseUrl + self.filename + "[Read more]\n"
 
         return string
 
@@ -71,7 +74,7 @@ def parseFiles(filenames):
                 else:
                     blurb.append(line)
 
-            newCharacter = Character(name, blurb, filename)
+            newCharacter = Character(name, blurb[:-1], filename)
             characters.append(newCharacter)
 
 
