@@ -26,7 +26,7 @@ Powers and Abilities::
 * Psychic weapons
 
 == Biography
-link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Crash-Backstory[Backstory]
+link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Crash-Backstory[In her own Words.]
 
 === Personality
 Just because she was raised to be a hero, doesn’t mean she has to be.
@@ -40,7 +40,7 @@ She operates with a kind of unthinking tough love, showing how much she wants to
 Of course, all this outward aggression masks deep-seated insecurities, and incredibly weak self-esteem.
 She’s spent her life knowing she’s not good enough, and all she wants to do is prove that she is.
 She has put up walls around her emotions, because the people she lets in have the ability to hurt her.
-Behind those walls, there is someone who truly needs to be the kind of hero even she can believe in.
+Behind those walls, there is someone who truly needs to be the kind of hero even *she* can believe in.
 
 She is driven by a need to fix the world around her, and will inevitably try to do so, even if she lacks the capability.
 She will go to almost any length to help a teammate, though she might give them a strongly-worded, and likely profane lecture at the same time.
@@ -61,20 +61,51 @@ They tried to treat her like the kind of supers they knew, and gave her everythi
 They didn’t give her what a supergenius needed.
 
 === When the Team first got together
+Crash didn’t want to go to the Homecoming dance at all.
+It brought back too many memories of being the odd one out—too tall, too broad-shouldered, too many people wanting to impress her parents.
+
+But Mom and Dad had been asking a lot of questions about her lack of a social life, so she sucked it up.
+
+It turned out to be the best possible kind of disaster.
+
+When Homewrecker attacked, Crash didn’t know how she could help.
+She wasn’t the type to punch things.
+But the giant mech did sort of fall inside her wheelhouse, so she got to work on its guidance systems.
+When the unknown super soared in and started hitting it, things got much easier.
+
+Together, Crash and the super she’d just met took down Homewrecker.
+Yes, the thing with Silver Mask was a tragedy, but Madison was equipped to handle it, and it wasn’t like she was hurt or anything, just full-time Hero.
+
+And Crash met Win, the doomed Hero, and her team mate and best-friend-to-be.
+
+They ended up pouring out their hearts, and revealing their secret identities to each other in post-combat catharsis, and starting in on a team up that would change the course of both of their lives in ways they couldn’t have possibly imagined.
 
 === Prelude
+I don’t even remember, except she melted a statue.
+
 
 === Aegis Zombies
+Maybe a recap someday!
 
 === Dimension Hop
+Not my City fiction!
 
 === Life in the tower
+Mushy stuff here!
 
 === Wisconsin
+Cheese-themed AirBnB?
 
 == Powers and Abilities.
-Crash has a genius level intellect.
-She is able to understand technology several levels ahead of what is commonly available.
-She speaks multiple languages, and is a 5.0 student.
+Gadgets and Hacking::
+Crash is a technomancer.
+There isn’t a device made she can’t figure out, given enough time and tools.
+Even alien devices fall to her intellect, eventually.
+She can repurpose almost any tech, and jerry-rig almost any equipment.
+And she gets computers.
+She’s responsible for upgrading the phones of all of the Strays, not to mention their heads-up displays, and various bits of mechanized hardware she’s designed for each member.
 
-She also possesses newly surfacing psychic abilities.
+Psychic weapons::
+Admittedly, she isn’t very good at it yet, but Crash is a budding psychic.
+She started out with the ability to communicate words telepathically, and has been growing her skill toward emotions, and combat capabilities.
+Currently, when she concentrates (or is very upset) she’s able to mind-blast opponents, or communicate how she’s feeling directly into another person’s brain.
