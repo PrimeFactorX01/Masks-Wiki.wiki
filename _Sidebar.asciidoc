@@ -1,5 +1,10 @@
 [%hardbreaks]
 link:Home[*Table of Contents*]
-link:player-characters[PCs]
+PCs
+- link:Crash[]
+- link:Kid-Robo[Kid Robo]
+- link:Pluck[]
+- link:Rufio[]
+- link:Splendid[]
 link:Non-player-characters[NPCs]
 link:Logs[]
