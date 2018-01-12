@@ -8,16 +8,16 @@ import re
 class Character:
     """ Character and Blurb """
 
-    def __init__(self, name, blurb):
+    def __init__(self, name, blurb, filename):
         self.name = name
         self.blurb = blurb
+        self.filename = filename
 
 
     def toAsciidoc(self):
-        string = '\n== ' + self.name + "\n\n"
+        string = '\n=== ' + self.name + "\n\n"
 
         string += "".join(self.blurb)
-
 
         return string
 
@@ -32,11 +32,11 @@ def getFileNames():
 def printNpcs(npcList):
 
     with open('Non-Player-Characters.asciidoc', 'w') as file:
-
         file.write('= NPC List\n:showtitle!:\n\n')
 
         for npc in npcList:
             file.write(npc.toAsciidoc())
+
 def parseFiles(filenames):
 
     characters = []
@@ -59,7 +59,7 @@ def parseFiles(filenames):
             if (line == "AKA::"):
                 otherName = file.readline().strip()
                 otherBlurb = {"see " + name + '\n',}
-                alias = Character(otherName, otherBlurb)
+                alias = Character(otherName, otherBlurb, filename)
                 characters.append(alias)
             else:
                 blurb.append(line)
@@ -71,7 +71,7 @@ def parseFiles(filenames):
                 else:
                     blurb.append(line)
 
-            newCharacter = Character(name, blurb)
+            newCharacter = Character(name, blurb, filename)
             characters.append(newCharacter)
 
 
