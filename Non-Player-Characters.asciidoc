@@ -4,17 +4,15 @@
 
 NOTE: This page is automatically generated from the individual character pages.
 Please do not make changes here, as they will be overwritten.
-Instead, follow the link and make changes there and rerun the generator.
-
-== NPCs
+Instead, follow the link, make changes there and rerun the generator.
 
 
-=== Agent May
+== Agent May
 
 see Argent
  link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Argent[Read more]
 
-=== Argent
+== Argent
 
 
 The former Silver Mask.
@@ -22,14 +20,14 @@ By all accounts, May should still be the _current_ Silver Mask, but fate has dec
 While powered, she kept a close relationship with AEGIS, and now unpowered, she works for them directly.
  link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Argent[Read more]
 
-=== Foreman
+== Foreman
 
 A supervillian that once led the Wrecking Crew.And Howard’s Dad.
 Until recently, called Tranquility Gardens Super MAX home.
 Currently amnesiac.
  link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Foreman[Read more]
 
-=== Hexeria
+== Hexeria
 
 A smoldering blend of sex appeal and pragmatism wrapped in black leather, Hexaria is STRIKE's psychic agent, adept at both mindwipes and mental combat.
 She's been Anti's right-hand agent since the not-exactly-heroes came on the scene, but very little is known about the seductive heroine. She's powerful, that much is certain, and very willing to use that power. Beyond that, she seems devoted to STRIKE's cause, and committed to Anti's team
@@ -37,7 +35,7 @@ She's been Anti's right-hand agent since the not-exactly-heroes came on the scen
 But as to where she came from, or what brought her to STRIKE's side, no one is certain.
  link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Hexeria[Read more]
 
-=== Homewrecker
+== Homewrecker
 
 
 The child of a notorious supervillian, Howard has decided to follow in his Father’s footsteps.
@@ -50,12 +48,12 @@ But at least he can go break other people’s homes now.
 Literally.
  link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Homewrecker[Read more]
 
-=== Howard
+== Howard
 
 see Homewrecker
  link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Homewrecker[Read more]
 
-=== Silver Mask
+== Silver Mask
 
 The latest inheritor of the namesake mask, an artifact of incredible power.Adopted from an early age by the previous generation Silver Mask, Madison’s great strength, speed, and toughness are an asset to any Super Team.
 Except she can’t quite control her powers yet.
@@ -69,12 +67,12 @@ Kids at school tend to avoid her, knowing that those close to Supers can often b
 But hey, she’s, like, super strong. clouds and silver linings, right?
  link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Silver-Mask[Read more]
 
-=== Stein
+== Stein
 
 see Volt
  link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Volt[Read more]
 
-=== Volt
+== Volt
 
 
 STRIKE’s resident mad scientist.

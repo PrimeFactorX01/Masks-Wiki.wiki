@@ -14,11 +14,10 @@ class Character:
         self.blurb = blurb
         self.filename = filename[:-9]
 
-        print(self.filename)
 
 
     def toAsciidoc(self):
-        string = '\n=== ' + self.name + "\n\n"
+        string = '\n== ' + self.name + "\n\n"
 
         string += "".join(self.blurb)
 
@@ -43,9 +42,7 @@ def printNpcs(npcList):
 
     NOTE: This page is automatically generated from the individual character pages.
     Please do not make changes here, as they will be overwritten.
-    Instead, follow the link and make changes there and rerun the generator.
-
-    == NPCs
+    Instead, follow the link, make changes there and rerun the generator.
 
    """)
 
