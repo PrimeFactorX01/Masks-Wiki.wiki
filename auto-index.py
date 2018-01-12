@@ -3,7 +3,7 @@
 """ Generate and print index file for NPCs"""
 
 import os
-import re
+import textwrap
 
 class Character:
     """ Character and Blurb """
@@ -36,8 +36,23 @@ def getFileNames():
 
 def printNpcs(npcList):
 
+    preamble = textwrap.dedent("""\
+    = NPC List
+    :showtitle!:
+    :toc:
+
+    NOTE: This page is automatically generated from the individual character pages.
+    Please do not make changes here, as they will be overwritten.
+    Instead, follow the link and make changes there and rerun the generator.
+
+    == NPCs
+
+   """)
+
     with open('Non-Player-Characters.asciidoc', 'w') as file:
-        file.write('= NPC List\n:showtitle!:\n\n')
+
+        file.write(preamble)
+
 
         for npc in npcList:
             file.write(npc.toAsciidoc())
