@@ -12,7 +12,9 @@ class Character:
     def __init__(self, name, blurb, filename):
         self.name = name
         self.blurb = blurb
-        self.filename = filename
+        self.filename = filename[:-9]
+
+        print(self.filename)
 
 
     def toAsciidoc(self):
