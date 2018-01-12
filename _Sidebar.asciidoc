@@ -1,1 +1,2 @@
-link:Non-player-characters[NPCs]
+* link:Non-player-characters[NPCs]
+** link:[Argent]
