@@ -1,1 +1,10 @@
 Welcome to the Masks-Wiki wiki!
+
+* Player Characters
+** link:Crash[]
+** link:Kid-Robo[Kid Robo]
+** link:Pluck[]
+** link:Rufio[]
+** link:Splendid[]
+* NPCs
+* Game Logs
