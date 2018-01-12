@@ -1,13 +1,22 @@
 = Crash
+:showtitle!:
 
-Real Name:: Leighanna Lawson
-Super name:: Crash (Former: First Light)
+== Overview
+Real Name::
+Leighanna Lawson
+
+Super name::
+Crash (Former: First Light)
+
 Powers and Abilities::
 * Gadgets and Hacking
 * Psychic weapons
 
 == Biography
 link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Crash-Backstory[Backstory]
+
+=== Personality
+
 
 
 === Early Life
