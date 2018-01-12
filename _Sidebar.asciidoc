@@ -1,2 +1,4 @@
-* link:Non-player-characters[NPCs]
-** link:Argent[Argent]
+[%hardbreaks]
+link:player-characters[PCs]
+link:Non-player-characters[NPCs]
+link:Logs[]
