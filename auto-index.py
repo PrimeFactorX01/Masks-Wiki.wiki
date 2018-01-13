@@ -44,7 +44,7 @@ def printNpcs(npcList):
     Please do not make changes here, as they will be overwritten.
     Instead, follow the link, make changes there and rerun the generator.
 
-   """)
+    """)
 
     with open('Non-Player-Characters.asciidoc', 'w') as file:
 
@@ -79,7 +79,7 @@ def parseFiles(filenames):
                 alias = Character(otherName, otherBlurb, filename)
                 characters.append(alias)
             else:
-                blurb.append(line)
+                blurb.append(line + "\n")
 
 
             for line in file:
