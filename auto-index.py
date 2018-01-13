@@ -12,7 +12,7 @@ class Character:
     def __init__(self, name, blurb, filename):
         self.name = name
         self.blurb = blurb
-        self.filename = filename[:-9]
+        self.filename = filename
 
 
 
@@ -56,8 +56,9 @@ def print_npcs(npcList):
 
 def see_entry(name:str, other_name: str, link: str) -> Character:
 
-    # anchor = Character.baseUrl + "#" + link.replace(' ', '-')
-    blurb = {"see: " + name + '\n',}
+    anchor = Character.baseUrl + "Non-Player-Characters#" + link.replace(' ', '-').lower()
+    blurb = {"see: " + anchor + '[' + name + ']\n',}
+    print(blurb)
     alias = Character(other_name, blurb, link)
 
     return alias
@@ -71,6 +72,7 @@ def parse_files(filenames):
     for filename in filenames:
         path = "npc/" + filename
         with open(path, 'r') as file:
+            filename = filename[:-9]
 
             name = file.readline()[1:]
             name = name.strip()
