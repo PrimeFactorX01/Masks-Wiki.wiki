@@ -16,7 +16,7 @@ class Character:
 
 
 
-    def toAsciidoc(self):
+    def to_asciicode(self):
         string = '\n== ' + self.name + "\n\n"
 
         string += "".join(self.blurb)
@@ -52,7 +52,7 @@ def printNpcs(npcList):
 
 
         for npc in npcList:
-            file.write(npc.toAsciidoc())
+            file.write(npc.to_asciicode())
 
 def parseFiles(filenames):
 
