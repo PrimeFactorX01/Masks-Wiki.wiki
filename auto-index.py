@@ -87,6 +87,9 @@ def parse_files(filenames):
                 otherName = file.readline().strip()
                 alias = see_entry(name, otherName, filename)
                 characters.append(alias)
+
+                # discard next blank line
+                file.readline()
             else:
                 blurb.append(line + "\n")
 
