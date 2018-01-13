@@ -27,13 +27,13 @@ class Character:
 
 def main():
 
-    names = parseFiles(getFileNames())
-    printNpcs(names)
+    names = parse_files(get_filenames())
+    print_npcs(names)
 
-def getFileNames():
+def get_filenames():
     return os.listdir('npc')
 
-def printNpcs(npcList):
+def print_npcs(npcList):
 
     preamble = textwrap.dedent("""\
     = NPC List
@@ -54,7 +54,17 @@ def printNpcs(npcList):
         for npc in npcList:
             file.write(npc.to_asciicode())
 
-def parseFiles(filenames):
+def see_entry(name:str, other_name: str, link: str) -> Character:
+
+    # anchor = Character.baseUrl + "#" + link.replace(' ', '-')
+    blurb = {"see: " + name + '\n',}
+    alias = Character(other_name, blurb, link)
+
+    return alias
+
+
+
+def parse_files(filenames):
 
     characters = []
 
@@ -75,8 +85,7 @@ def parseFiles(filenames):
             blurb = list()
             if (line == "AKA::"):
                 otherName = file.readline().strip()
-                otherBlurb = {"see: " + name + '\n',}
-                alias = Character(otherName, otherBlurb, filename)
+                alias = see_entry(name, otherName, filename)
                 characters.append(alias)
             else:
                 blurb.append(line + "\n")
