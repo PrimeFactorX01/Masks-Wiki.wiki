@@ -9,8 +9,8 @@ Instead, follow the link, make changes there and rerun the generator.
 
 == Agent May
 
-see Argent
- link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Argent[Read more]
+see: Argent
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Argent[Read more])
 
 == Argent
 
@@ -18,35 +18,39 @@ see Argent
 The former Silver Mask.
 By all accounts, May should still be the _current_ Silver Mask, but fate has decided to rob her of her powers in her prime.
 While powered, she kept a close relationship with AEGIS, and now unpowered, she works for them directly.
- link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Argent[Read more]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Argent[Read more])
 
 == Corona
 
-Crash's mother.She, along with her husband link:Eclipse[], are the premier power couple in Halcyon City.
+Crash's mother.
+She, along with her husband link:Eclipse[], are the premier power couple in Halcyon City.
 Raised by Supers herself, she has the Hero's Code ingrained into her DNA.
 Super Strong and Gifted with the power of flight, Corona will help bring about a _Bright New day!_
- link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Corona[Read more]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Corona[Read more])
 
 == Eclipse
 
-Crash's Father and former leaader of the Sunset Crusaders.Inhumanely strong and impossibly durable, he has been one of Halcyon's top heroes for a good long time.
+Crash's Father and former leaader of the Sunset Crusaders.
+Inhumanely strong and impossibly durable, he has been one of Halcyon's top heroes for a good long time.
 He has a strong sense of justice and morality, and will bring about a _bright new day_ with the strength of his fists.
- link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Eclipse[Read more]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Eclipse[Read more])
 
 == Foreman
 
-A supervillian that once led the Wrecking Crew.And Howard’s Dad.
+A supervillian that once led the Wrecking Crew.
+And Howard’s Dad.
 Until recently, called Tranquility Gardens Super MAX home.
 Currently amnesiac.
- link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Foreman[Read more]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Foreman[Read more])
 
 == Hexeria
 
 A smoldering blend of sex appeal and pragmatism wrapped in black leather, Hexaria is STRIKE's psychic agent, adept at both mindwipes and mental combat.
+
 She's been Anti's right-hand agent since the not-exactly-heroes came on the scene, but very little is known about the seductive heroine. She's powerful, that much is certain, and very willing to use that power. Beyond that, she seems devoted to STRIKE's cause, and committed to Anti's team
 
 But as to where she came from, or what brought her to STRIKE's side, no one is certain.
- link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Hexeria[Read more]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Hexeria[Read more])
 
 == Homewrecker
 
@@ -59,25 +63,27 @@ Towering behemoths of internal combustion and hydraulics.
 Usually with a wrecking-crew theme. He’s from a broken home.
 But at least he can go break other people’s homes now.
 Literally.
- link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Homewrecker[Read more]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Homewrecker[Read more])
 
 == Howard
 
-see Homewrecker
- link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Homewrecker[Read more]
+see: Homewrecker
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Homewrecker[Read more])
 
 == Quantum
 
-AEGIS's top support team.All by himself.
+AEGIS's top support team.
+All by himself.
 Sorta.
 Quantum is connected to an unknown number of his parallel selves.
 This gives him an incredible amount of mental processing power.
 Unfortunately, it only works when he is not being watched.
- link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Quantum[Read more]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Quantum[Read more])
 
 == Silver Mask
 
-The latest inheritor of the namesake mask, an artifact of incredible power.Adopted from an early age by the previous generation Silver Mask, Madison’s great strength, speed, and toughness are an asset to any Super Team.
+The latest inheritor of the namesake mask, an artifact of incredible power.
+Adopted from an early age by the previous generation Silver Mask, Madison’s great strength, speed, and toughness are an asset to any Super Team.
 Except she can’t quite control her powers yet.
 
 She wasn’t supposed to go full-time yet.
@@ -87,12 +93,12 @@ Forced to attempt to live a normal life despite, she is an "out" super.
 Except for instead of having a public secret identity…​ she doesn’t have one at all.
 Kids at school tend to avoid her, knowing that those close to Supers can often become targets.
 But hey, she’s, like, super strong. clouds and silver linings, right?
- link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Silver-Mask[Read more]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Silver-Mask[Read more])
 
 == Stein
 
-see Volt
- link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Volt[Read more]
+see: Volt
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Volt[Read more])
 
 == Volt
 
@@ -104,4 +110,4 @@ and generally involve (possibly extraneous) lightning.
 Though he is commonly paired with Hexeria for STRIKE field assignments, he is a top agent in his own right, both in and out of the lab.
 His control of lightning extends beyond its use as an explosive adjuvant making him a powerful force on the battlefield.
 Meanwhile, his supreme intellect makes him an even more dramatic threat off it.
- link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Volt[Read more]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Volt[Read more])
