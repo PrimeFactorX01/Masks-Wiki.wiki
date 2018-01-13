@@ -21,7 +21,7 @@ class Character:
 
         string += "".join(self.blurb)
 
-        string += " link:" + Character.baseUrl + self.filename + "[Read more]\n"
+        string += "link:" + Character.baseUrl + self.filename + "[\[Read more\]\n"
 
         return string
 
@@ -75,7 +75,7 @@ def parseFiles(filenames):
             blurb = list()
             if (line == "AKA::"):
                 otherName = file.readline().strip()
-                otherBlurb = {"see " + name + '\n',}
+                otherBlurb = {"see: " + name + '\n',}
                 alias = Character(otherName, otherBlurb, filename)
                 characters.append(alias)
             else:
