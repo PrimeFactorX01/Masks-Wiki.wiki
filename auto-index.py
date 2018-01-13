@@ -84,12 +84,12 @@ def parse_files(filenames):
 
             blurb = list()
             if (line == "AKA::"):
-                otherName = file.readline().strip()
-                alias = see_entry(name, otherName, filename)
+                alias = see_entry(name, file.readline().strip(), filename)
                 characters.append(alias)
 
                 # discard next blank line
                 file.readline()
+
             else:
                 blurb.append(line + "\n")
 
