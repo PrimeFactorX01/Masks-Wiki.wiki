@@ -58,7 +58,6 @@ def see_entry(name:str, other_name: str, link: str) -> Character:
 
     anchor = Character.baseUrl + "Non-Player-Characters#" + link.replace(' ', '-').lower()
     blurb = {"see: " + anchor + '[' + name + ']\n',}
-    print(blurb)
     alias = Character(other_name, blurb, link)
 
     return alias
