@@ -21,7 +21,7 @@ class Character:
 
         string += "".join(self.blurb)
 
-        string += "link:" + Character.baseUrl + self.filename + "[\[Read more\]\n"
+        string +=  "(link:" + Character.baseUrl + self.filename + "[Read more])\n"
 
         return string
 
