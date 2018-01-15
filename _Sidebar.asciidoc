@@ -8,3 +8,4 @@ PCs
 - link:Splendid[]
 link:Non-player-characters[NPCs]
 link:Logs[]
+link:Wiki-Style-Guide[Style Guide]
