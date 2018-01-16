@@ -38,7 +38,7 @@ def print_npcs(npcList):
     preamble = textwrap.dedent("""\
     = NPC List
     :showtitle!:
-    :toc:
+    :toc: preamble
 
     NOTE: This page is automatically generated from the individual character pages.
     Please do not make changes here, as they will be overwritten.

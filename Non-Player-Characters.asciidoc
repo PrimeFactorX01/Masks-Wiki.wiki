@@ -1,6 +1,6 @@
 = NPC List
 :showtitle!:
-:toc:
+:toc: preamble
 
 NOTE: This page is automatically generated from the individual character pages.
 Please do not make changes here, as they will be overwritten.
@@ -33,6 +33,11 @@ Crash's Father and former leaader of the Sunset Crusaders.
 Inhumanely strong and impossibly durable, he has been one of Halcyon's top heroes for a good long time.
 He has a strong sense of justice and morality, and will bring about a _bright new day_ with the strength of his fists.
 (link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Eclipse[Read more])
+
+== Everbright
+
+
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Everbright[Read more])
 
 == Foreman
 
@@ -74,6 +79,11 @@ see: https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Non-Player-Characters#hom
 
 see: https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Non-Player-Characters#rave[Rave]
 (link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Rave[Read more])
+
+== Madison
+
+see: https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Non-Player-Characters#silver-mask[Silver Mask]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Silver-Mask[Read more])
 
 == Quantum
 
