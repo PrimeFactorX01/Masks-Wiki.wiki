@@ -1,3 +1,9 @@
+= Style Guide
+:showtitle:
+:source-highlighter: rouge
+:icons: font
+
+
 * Use AsciiDoc as the edit mode
 * Include `:showtitle!:` in the header to avoid repeating the title.
 * If available, use a Character's current Super-name
@@ -16,9 +22,9 @@ This assists in version control and editing.
 AKA::
 Other Name
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
-In hendrerit quis lacus a vehicula. In hac habitasse platea dictumst. 
-Maecenas condimentum nulla leo, id ultricies diam euismod et. Praesent euismod molestie ligula vel volutpat. 
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+In hendrerit quis lacus a vehicula. In hac habitasse platea dictumst.
+Maecenas condimentum nulla leo, id ultricies diam euismod et. Praesent euismod molestie ligula vel volutpat.
 Praesent faucibus suscipit tempor.
 Vivamus vel rutrum nunc.
 
