@@ -2,14 +2,11 @@
 
 
 == January 12, 2017
-[abstract]
---
 [quote,Splendid]
 ____
 It's too big William.
 I need two hands just to hold it!
 ____
---
 
 .Players
 * Erik -- GM
