@@ -12,6 +12,7 @@ Though he is commonly paired with Hexeria for STRIKE field assignments, he is a 
 His control of lightning extends beyond its use as an explosive adjuvant making him a powerful force on the battlefield.
 Meanwhile, his supreme intellect makes him an even more dramatic threat off it.
 
+
 == Overview
 
 Real Name::
@@ -22,6 +23,9 @@ Volt
 
 Aliases::
 Lightning Lad
+
+Powers and Abilities::
+Elemental Control - Lightning.
 
 == Biography
 
@@ -37,3 +41,7 @@ Lightning Lad
 Not as smart as me.
 And includes non-essential lightening in technical schematics.
 But otherwise ok.
+
+
+== Trivia
+* His lab has a lot of unnecessary Jacob's ladders and other displays of electricity.

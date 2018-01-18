@@ -37,6 +37,17 @@ He has a strong sense of justice and morality, and will bring about a _bright ne
 == Everbright
 
 
+Chosen by link:Pluck[Jackie] to inherit link:Sage[Sage's] powers, she is now a powerful superhero with responsibilities that she never asked for.
+But she's going to damn well use them.
+She didn't get stuck inside her own mind for (perceived) years fighting an unspeakable horror only to keep a status quo that keeps her and people like her down.
+Fuck that noise.
+Like, seriously.
+
+Powers and Abilities::
+Sorcery
+
+
+
 (link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Everbright[Read more])
 
 == Foreman
@@ -119,8 +130,8 @@ Except she can’t quite control her powers yet.
 She wasn’t supposed to go full-time yet.
 And now she can’t stop.
 An accident has melted the mask onto her face, leaving her permanently in powered.footnote:[Hardly Secret at this point]
-Forced to attempt to live a normal life despite, she is an "out" super.
-Except for instead of having a public secret identity…​ she doesn’t have one at all.
+Forced to attempt to live a normal life despite, she is an "`out`" super.
+Except for instead of having a public secret identity...​ she doesn’t have one at all.
 Kids at school tend to avoid her, knowing that those close to Supers can often become targets.
 But hey, she’s, like, super strong. clouds and silver linings, right?
 (link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Silver-Mask[Read more])
@@ -139,4 +150,5 @@ and generally involve (possibly extraneous) lightning.
 Though he is commonly paired with Hexeria for STRIKE field assignments, he is a top agent in his own right, both in and out of the lab.
 His control of lightning extends beyond its use as an explosive adjuvant making him a powerful force on the battlefield.
 Meanwhile, his supreme intellect makes him an even more dramatic threat off it.
+
 (link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Volt[Read more])
