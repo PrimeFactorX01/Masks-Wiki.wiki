@@ -9,18 +9,31 @@ Become a Super Hero, that's what!
 At least, that's what Maxi has done.
 Leveraging his self-defense training and his natural athleticism, this rich-kid has donned white and blue spandex to hit the streets, jump off buildings -- and most importantly -- save the city.
 
+---
+
+Maxi has recently received and accepted an invitation from link:Lancelot[] to join link:The-Icons[The Icons] -- a new up and coming super-hero team.
+He has donned the experimental Galahad Mech-suit and is now trying to figure out what it's like to _finally_ be a real hero.
+
 == Overview
 
 Real Name::
 Maximillian Alexander Xanatos
 
-Super Name::
-Splendid
+=== Splendid
 
 Powers and Abilities::
 * Martial Arts
 * Acrobatics
 * Comically large sums of money.
+
+=== Galahad
+
+Powers and Abilities::
+* Experimental Weapon Systems
+* Experimental Jet Boosters
+* Experimental Strength, Tactics, & Response Enhancement & support System (STRESS)
+
+
 
 == Biography
 === Personality
