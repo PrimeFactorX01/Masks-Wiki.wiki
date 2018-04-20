@@ -1,11 +1,7 @@
 = The Strays
 :!showtitle:
 
-A team-up of young heroes who kinda just fell in with each other.
-The Strays a loosely lead by Crash
-They are a ragtag bunch.
-Luckily, they're more than just teammates.
-Their friends.
+Not so much an intentional teamup, as a bunch of outcast heroes who just sort of fell in with each other, The Strays are loosely led by Crash, the pissed off technomantic daughter of Big Name Heroes. She’s tried to pass the torch countless times, but none of the others seem to want to try to be in charge either. Though they complain loudly about one another, and their collaboration is often messy and incredibly unsafe, all it takes is putting one Stray in danger to bring down the explosive fury of the rest. They’re more than teammates. They’re even more than friends. They’re family.
 
 Leader:: Crash
 

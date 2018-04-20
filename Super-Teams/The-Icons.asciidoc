@@ -1,12 +1,7 @@
 = The Icons
 :!showtitle:
 
-The icons are a new team-up lead by Lancelot.
-They possess a corporate backing and serious name recognition despite their novelty.
-With a naming scheme based loosely on the Knights of the Round Table, Lancelot hopes to not only fight the good fight, but to inspire others to be good and just.
-Each member has been hand-picked to be an an a symbol of that ideal.
-A paragon of virtue.
-An _icon_
+A newly assembled team of younger Supers, the Icons were hand picked and collected by Lancelot, pilot of the mech Camelot. Brought together to fight the good fight, and inspire the world to virtue and justice, they have almost celebrity status, with name recognition and incredibly lucrative corporate backing. Composed of a group of mech-suit using heroes named after the Knights of the Round Table, the Icons are an evolving unit, learning to work with both their equipment, and each other. While Lancelot brought them together with the best of intentions, they are still striving to prove that might does not make right. But they will, because that’s what they are. Symbols of an ideal. Paragons. Icons.
 
 Leader:: Lancelot
 
