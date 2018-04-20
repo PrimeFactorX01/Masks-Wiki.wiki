@@ -12,7 +12,7 @@ Leader:: Lancelot
 
 Team Members::
 * Arthur
-* Galahad
-* Guinevere
+* link:Splendid[Galahad]
+* link:Guinevere[]
 * Kay
-* Merlin
+* link:Everbright[Merlin]
