@@ -1,0 +1,18 @@
+= The Icons
+:!showtitle:
+
+The icons are a new team-up lead by Lancelot.
+They possess a corporate backing and serious name recognition despite their novelty.
+With a naming scheme based loosely on the Knights of the Round Table, Lancelot hopes to not only fight the good fight, but to inspire others to be good and just.
+Each member has been hand-picked to be an an a symbol of that ideal.
+A paragon of virtue.
+An _icon_
+
+Leader:: Lancelot
+
+Team Members::
+* Arthur
+* Galahad
+* Guinevere
+* Kay
+* Merlin
