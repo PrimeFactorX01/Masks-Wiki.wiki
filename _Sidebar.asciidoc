@@ -8,4 +8,5 @@ PCs
 - link:Splendid[]
 link:Non-player-characters[NPCs]
 link:Logs[]
+link:Super-Teams[Super Teams]
 link:Wiki-Style-Guide[Style Guide]
