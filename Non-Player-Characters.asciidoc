@@ -19,6 +19,11 @@ By all accounts, May should still be the _current_ Silver Mask, but fate has dec
 While powered, she kept a close relationship with AEGIS, and now unpowered, she works for them directly.
 (link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Argent[Read more])
 
+== Arthur
+
+A Sentient computer that works with the Icons
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Arthur[Read more])
+
 == Corona
 
 Crash's mother.
@@ -36,10 +41,14 @@ He has a strong sense of justice and morality, and will bring about a _bright ne
 
 == Everbright
 
+Pot-smoking, head-strong teen with social justice on the mind turned Supreme Arcane power-house with Social justice on the agenda
 
 Chosen by link:Pluck[Jackie] to inherit link:Sage[Sage's] powers, she is now a powerful superhero with responsibilities that she never asked for.
-But she's going to damn well use them.
+
+But she's going to damn well take advantage of them.
+
 She didn't get stuck inside her own mind for (perceived) years fighting an unspeakable horror only to keep a status quo that keeps her and people like her down.
+
 Fuck that noise.
 Like, seriously.
 
@@ -54,6 +63,11 @@ And Howard’s Dad.
 Until recently, called Tranquility Gardens Super MAX home.
 Currently amnesiac.
 (link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Foreman[Read more])
+
+== Guinevere
+
+Once known as the the superhero known as Hope, Guinevere is the token female of the icons.
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Guinevere[Read more])
 
 == Hexeria
 
@@ -78,6 +92,11 @@ But at least he can go break other people’s homes now.
 Literally.
 (link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Homewrecker[Read more])
 
+== Hope
+
+see: https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Non-Player-Characters#guinevere[Guinevere]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Guinevere[Read more])
+
 == Howard
 
 see: https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Non-Player-Characters#homewrecker[Homewrecker]
@@ -92,6 +111,11 @@ see: https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Non-Player-Characters#rav
 
 see: https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Non-Player-Characters#silver-mask[Silver Mask]
 (link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Silver-Mask[Read more])
+
+== Merlin
+
+see: https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Non-Player-Characters#everbright[Everbright]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Everbright[Read more])
 
 == Quantum
 
@@ -137,6 +161,18 @@ But hey, she’s, like, super strong. clouds and silver linings, right?
 
 see: https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Non-Player-Characters#volt[Volt]
 (link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Volt[Read more])
+
+== Theo
+
+see: https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Non-Player-Characters#theseus[Theseus]
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Theseus[Read more])
+
+== Theseus
+
+New student of Halcyon City.
+Wheelchair-bound.
+
+(link:https://github.com/PrimeFactorX01/Masks-Wiki/wiki/Theseus[Read more])
 
 == Volt
 

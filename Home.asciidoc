@@ -8,5 +8,6 @@ Welcome to the Masks-Wiki wiki!
 ** link:Splendid[]
 * link:Non-player-Characters[NPCs]
 * link:logs[Session Logs]
+* link:Super-Teams[Super Teams]
 * link:Wiki-Style-Guide[Style Guide]
 * link:Trivia[]
